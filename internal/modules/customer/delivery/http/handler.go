@@ -6,9 +6,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/ORG/wifi-backend/internal/modules/customer/domain"
-	"github.com/ORG/wifi-backend/internal/modules/customer/usecase"
-	"github.com/ORG/wifi-backend/internal/platform/httpx"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer/domain"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer/usecase"
+	"github.com/ORG/management-wifi-backend/internal/platform/httpx"
 )
 
 type Handler struct{ svc *usecase.Service }

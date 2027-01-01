@@ -7,8 +7,8 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/ORG/wifi-backend/internal/modules/customer/domain"
-	"github.com/ORG/wifi-backend/internal/platform/httpx"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer/domain"
+	"github.com/ORG/management-wifi-backend/internal/platform/httpx"
 )
 
 // customerRow adalah bentuk tabel. Tag GORM hanya boleh ada di sini.

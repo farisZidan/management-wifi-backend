@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ORG/wifi-backend/internal/platform/httpx"
+	"github.com/ORG/management-wifi-backend/internal/platform/httpx"
 )
 
 type Status string

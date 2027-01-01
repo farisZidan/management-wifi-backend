@@ -4,10 +4,10 @@ import (
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 
-	custhttp "github.com/ORG/wifi-backend/internal/modules/customer/delivery/http"
-	"github.com/ORG/wifi-backend/internal/modules/customer/repository"
-	"github.com/ORG/wifi-backend/internal/modules/customer/usecase"
-	"github.com/ORG/wifi-backend/internal/platform/eventbus"
+	custhttp "github.com/ORG/management-wifi-backend/internal/modules/customer/delivery/http"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer/repository"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer/usecase"
+	"github.com/ORG/management-wifi-backend/internal/platform/eventbus"
 )
 
 type Module struct {

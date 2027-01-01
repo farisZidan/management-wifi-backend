@@ -3,8 +3,8 @@ package usecase
 import (
 	"context"
 
-	"github.com/ORG/wifi-backend/internal/modules/customer/domain"
-	"github.com/ORG/wifi-backend/internal/platform/eventbus"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer/domain"
+	"github.com/ORG/management-wifi-backend/internal/platform/eventbus"
 )
 
 const EventCustomerCreated = "customer.created"
