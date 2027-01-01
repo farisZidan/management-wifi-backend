@@ -9,8 +9,8 @@ import (
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 
-	"github.com/ORG/wifi-backend/internal/modules/customer"
-	"github.com/ORG/wifi-backend/internal/platform/eventbus"
+	"github.com/ORG/management-wifi-backend/internal/modules/customer"
+	"github.com/ORG/management-wifi-backend/internal/platform/eventbus"
 )
 
 func main() {
