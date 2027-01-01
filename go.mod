@@ -1,4 +1,4 @@
-module github.com/ORG/wifi-backend
+module github.com/ORG/management-wifi-backend
 
 go 1.26.0
 
