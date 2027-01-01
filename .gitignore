@@ -1,0 +1,16 @@
+# build
+/bin/
+*.exe
+/tmp/
+coverage.out
+
+# rahasia: JANGAN commit .env
+.env
+
+# editor & OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+Thumbs.db
+.DS_Store

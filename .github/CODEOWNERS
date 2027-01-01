@@ -1,0 +1,11 @@
+# Ganti @username dengan akun GitHub anggota tim.
+# PR yang mengubah folder di bawah otomatis meminta review pemiliknya.
+*                               @KETUA
+/internal/platform/             @KETUA
+/internal/modules/identity/     @KETUA
+/cmd/                           @KETUA
+/internal/modules/workorder/    @ORANG1
+/internal/modules/billing/      @ORANG2
+/internal/modules/supervision/  @ORANG3
+/internal/modules/customer/     @ORANG4
+/internal/modules/ticket/       @ORANG4
